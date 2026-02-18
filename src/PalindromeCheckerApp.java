@@ -1,18 +1,32 @@
 import java.util.Scanner;
-class UseCasePalindromeCheckerApp {
+/*class UseCasePalindromeCheckerApp {
     public static void main(String[] args){
-        Scanner sc = new Scanner(System.in);
-        System.out.println("Enter the word");
-        String word = sc.nextLine();
-        String reversed = "";
-        for(int i=word.length() - 1;i>=0;i--){
-            reversed += word.charAt(i);
-        }
-        if(word.equalsIgnoreCase(reversed)){
-            System.out.println("Palindrome");
-        }
-        else{
-            System.out.println("Not Palindrome");
+        System.out.println("Welcome to Palindrome Checker Management System");
+        System.out.println("Version: 1.0");
+        System.out.println("System Initialized Successfully");
+    }
+}*/
+
+public class PalindromeChecker {
+    public static void main(String[] args) {
+        String word = "madam";
+        if (isPalindrome(word)) {
+            System.out.println(word + " is a palindrome.");
+        } else {
+            System.out.println(word + " is not a palindrome.");
         }
     }
+    public static boolean isPalindrome(String str) {
+        int left = 0;
+        int right = str.length() - 1;
+        while (left < right) {
+            if (str.charAt(left) != str.charAt(right)) {
+                return false;
+            }git
+            left++;
+            right--;
+        }
+        return true;
+    }
 }
+
